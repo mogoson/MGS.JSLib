@@ -1,0 +1,24 @@
+{
+    "name": "com.mgs.jslib",
+    "version": "1.0.0",
+    "displayName": "JS Lib",
+    "description": "Library for Unity WebGL JavaScript and C# invoke function.",
+    "unity": "2021.3",
+    "keywords": [
+        "WebGL",
+        "Javascript",
+        "C#"
+    ],
+    "author": {
+        "name": "Mogoson",
+        "email": "mogoson@outlook.com",
+        "url": "https://github.com/mogoson"
+    },
+    "samples": [
+        {
+            "displayName": "Sample",
+            "description": "Sample for WebGL.",
+            "path": "Samples~/Sample"
+        }
+    ]
+}
