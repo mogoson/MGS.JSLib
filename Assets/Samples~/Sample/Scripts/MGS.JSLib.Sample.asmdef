@@ -1,0 +1,16 @@
+{
+    "name": "MGS.JSLib.Sample",
+    "rootNamespace": "MGS.JSLib.Sample",
+    "references": [
+        "GUID:376a486c40ea869478e4ff65e575f47d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
