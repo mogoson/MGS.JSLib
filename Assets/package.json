@@ -17,7 +17,7 @@
     "samples": [
         {
             "displayName": "Sample",
-            "description": "Sample for WebGL.",
+            "description": "Sample for JSLib.",
             "path": "Samples~/Sample"
         }
     ]
